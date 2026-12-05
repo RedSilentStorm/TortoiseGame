@@ -113,7 +113,7 @@ int main() {
 	while (energy > 0) {
 
 		printf("enter the action: ");
-		scanf("%s", &direction);
+		scanf(" %c", &direction);
 
 		if (direction == 'w') {
 			if (tx != 0) {
